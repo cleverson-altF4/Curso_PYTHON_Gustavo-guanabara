@@ -1,6 +1,7 @@
 from time import  sleep
-from traceback import print_tb
-
+#import os
+from rich.panel import Panel
+#from rich import print
 
 class TV:
     volumeMax = 100
@@ -13,6 +14,7 @@ class TV:
         self.canal = 1
 
     def __str__(self) -> str:
+
         if not self.ligada:
             return f"{self.marca} | Desligada"
         else:
@@ -36,34 +38,34 @@ class TV:
         print(f"{self.marca} - Desligada")
 
     def aumentarVolume(self):
-        if not self.volume:
-            print("")
+        if not self.ligada:
+            print("TV desligada")
             return
 
-        if self.volume > self.volumeMax:
+        if self.volume >= self.volumeMax:
             print(f"Volume está no máximo")
-
+            return
         self.volume += 1
 
+
     def diminuirVolume(self):
-        if not self.volume:
-            print("")
+        if not self.ligada:
+            print("TV Ligada")
             return
 
         if self.volume <= 0:
             print(f"Volume já está no mínimo")
-
+            return
         self.volume -= 1
 
-
-
     def mudarCanal(self, opcao):
-        if not self.canal:
+        if not self.ligada:
             print("TV desligada")
             return
 
         if opcao < 1 or opcao > self.canalMax:
             print(f"Selecione o canal existente | {self.canal} até {self.canalMax}")
+            return
 
         self.canal = opcao
 
@@ -76,10 +78,13 @@ class TV:
         else:
             print(opcao)
 
+    def barraVolume(self):
+        tamanho = 10
+        quantidade = self.volume * tamanho // self.volumeMax
+        cheio = "█" * quantidade
+        vazio = "." * (tamanho - quantidade)
+        return f"Volume: [{cheio}{vazio}] [{self.volume}/{self.volumeMax}]"
 
-
-televisao = TV("LG")
+televisao = TV("Samsung")
+#televisao.estrutura()
 televisao.ligarTV()
-televisao.aumentarVolume()
-print(televisao.volume)
-televisao.mudarCanal(-1)
