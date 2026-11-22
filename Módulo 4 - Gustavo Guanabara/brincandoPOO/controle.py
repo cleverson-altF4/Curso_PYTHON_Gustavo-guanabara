@@ -34,8 +34,9 @@ class TV:
         print('''
             Desligando Televisão
                ''')
+        print(f"{self.marca} - Desligando")
         sleep(1.5)
-        print(f"{self.marca} - Desligada")
+
 
     def aumentarVolume(self):
         if not self.ligada:
@@ -88,3 +89,5 @@ class TV:
 televisao = TV("Samsung")
 #televisao.estrutura()
 televisao.ligarTV()
+print(televisao.barraVolume())
+televisao.desligarTV()
