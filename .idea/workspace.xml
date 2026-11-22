@@ -5,10 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0ccaafef-fe5b-4e39-b925-621617c146fd" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/contaBancaria.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/str__getstate.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/brincandoPOO/controle.py" beforeDir="false" afterPath="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/brincandoPOO/controle.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/contaBancaria.py" beforeDir="false" afterPath="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/contaBancaria.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,61 +24,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.1691154979686E-6" />
-      <entry key="MS500" value="0.16753126537607405" />
-      <entry key="S2" value="3.253204853556004" />
-      <entry key="S5" value="6.327982577237756" />
-      <entry key="S10" value="7.943616062979643" />
-      <entry key="S30" value="9.258945917484517" />
-      <entry key="S60" value="9.687694597366898" />
-      <entry key="M2" value="10.800826490562622" />
-      <entry key="M5" value="16.43987355496101" />
-      <entry key="M10" value="27.164729230658295" />
-      <entry key="M15" value="37.99064797769382" />
-      <entry key="M30" value="68.91146248401422" />
-      <entry key="H1" value="134.27452399799347" />
-      <entry key="H2" value="300.49810625188695" />
-      <entry key="H4" value="650.9983891670345" />
-      <entry key="D1" value="2235.008567339122" />
-      <entry key="W1" value="3154.6778846879015" />
+      <entry key="MS100" value="8.638971571384516E-16" />
+      <entry key="MS500" value="0.001065431977044499" />
+      <entry key="S2" value="0.5001802214223844" />
+      <entry key="S5" value="3.072027516232798" />
+      <entry key="S10" value="5.99521330783136" />
+      <entry key="S30" value="9.498236876014879" />
+      <entry key="S60" value="10.733037169060855" />
+      <entry key="M2" value="12.264836530577762" />
+      <entry key="M5" value="18.12334809637863" />
+      <entry key="M10" value="28.91088377202815" />
+      <entry key="M15" value="39.757217586551306" />
+      <entry key="M30" value="70.7031105622508" />
+      <entry key="H1" value="136.0735260430974" />
+      <entry key="H2" value="302.2745091282671" />
+      <entry key="H4" value="652.7568022110609" />
+      <entry key="D1" value="2236.870538702318" />
+      <entry key="W1" value="3156.6500573145113" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0000000000575788" />
-      <entry key="S30" value="1.000626976962047" />
-      <entry key="S60" value="1.0455845086928743" />
-      <entry key="M2" value="1.5777356040486845" />
-      <entry key="M5" value="5.068403261843574" />
-      <entry key="M10" value="11.159974729962205" />
-      <entry key="M15" value="16.390592506299768" />
-      <entry key="M30" value="30.53168919480779" />
-      <entry key="H1" value="60.31570304469823" />
-      <entry key="H2" value="131.8832743832113" />
-      <entry key="H4" value="271.8510903087356" />
-      <entry key="D1" value="787.6770963502137" />
-      <entry key="W1" value="1045.6236551904692" />
+      <entry key="MS100" value="1.0000000006585446" />
+      <entry key="MS500" value="1.014601994020134" />
+      <entry key="S2" value="1.4169960907263413" />
+      <entry key="S5" value="1.9994160269594372" />
+      <entry key="S10" value="2.396144291769488" />
+      <entry key="S30" value="2.769635607527796" />
+      <entry key="S60" value="2.9220483721735997" />
+      <entry key="M2" value="3.491698211344702" />
+      <entry key="M5" value="6.97208809966621" />
+      <entry key="M10" value="13.057714792931538" />
+      <entry key="M15" value="18.29142128697834" />
+      <entry key="M30" value="32.44020111079586" />
+      <entry key="H1" value="62.22584145546363" />
+      <entry key="H2" value="133.78534308647568" />
+      <entry key="H4" value="273.75029452836895" />
+      <entry key="D1" value="789.6284600186077" />
+      <entry key="W1" value="1047.6144327144445" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.5034375412910675E-4" />
-      <entry key="MS500" value="0.3452871590404779" />
-      <entry key="S2" value="3.8594719719880572" />
-      <entry key="S5" value="7.130209907909479" />
-      <entry key="S10" value="8.835026252698494" />
-      <entry key="S30" value="10.220745015615174" />
-      <entry key="S60" value="10.710978609415815" />
-      <entry key="M2" value="12.354272517985155" />
-      <entry key="M5" value="21.47256157460228" />
-      <entry key="M10" value="38.2867921727658" />
-      <entry key="M15" value="54.344860251593" />
-      <entry key="M30" value="99.41096821355976" />
-      <entry key="H1" value="194.55929099206807" />
-      <entry key="H2" value="432.34696802653144" />
-      <entry key="H4" value="922.8126994938597" />
-      <entry key="D1" value="3022.6652138012023" />
-      <entry key="W1" value="4200.297484395113" />
+      <entry key="MS100" value="9.669871531204562E-7" />
+      <entry key="MS500" value="0.06503472233677898" />
+      <entry key="S2" value="1.1769668605731982" />
+      <entry key="S5" value="4.531489893081649" />
+      <entry key="S10" value="8.035224309220425" />
+      <entry key="S30" value="12.121229103968858" />
+      <entry key="S60" value="13.575203044196408" />
+      <entry key="M2" value="15.702931751527183" />
+      <entry key="M5" value="25.048047650668522" />
+      <entry key="M10" value="41.92484483372154" />
+      <entry key="M15" value="58.00834946692149" />
+      <entry key="M30" value="103.1091584452501" />
+      <entry key="H1" value="198.26744402440733" />
+      <entry key="H2" value="436.02494829376775" />
+      <entry key="H4" value="926.4700719344086" />
+      <entry key="D1" value="3026.4785070151156" />
+      <entry key="W1" value="4204.260428427048" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -175,7 +172,7 @@
       <recent name="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/brincando com POO" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.contaBancaria-Melhorada">
+  <component name="RunManager">
     <configuration default="true" type="PythonConfigurationType" factoryName="Python">
       <module name="Curso_PYTHON_Gustavo-guanabara" />
       <option name="ENV_FILES" value="" />
@@ -383,6 +380,7 @@
       <workItem from="1795213353388" duration="2248000" />
       <workItem from="1795278519868" duration="7038000" />
       <workItem from="1795360967416" duration="3281000" />
+      <workItem from="1795369230216" duration="438000" />
     </task>
     <servers />
   </component>
@@ -419,9 +417,9 @@
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$rich02.coverage" NAME="rich02 Coverage Results" MODIFIED="1795215322064" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Rich" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$desafio.coverage" NAME="desafio Coverage Results" MODIFIED="1787410661225" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Aprendizado_Drones/Aprendendo try e except/desafio" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$funcionario.coverage" NAME="funcionario Coverage Results" MODIFIED="1786836425976" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />
-    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$contaBancaria.coverage" NAME="contaBancaria Coverage Results" MODIFIED="1795364082842" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios" />
+    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$contaBancaria.coverage" NAME="contaBancaria Coverage Results" MODIFIED="1795369399478" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$str__getstate.coverage" NAME="str__getstate Coverage Results" MODIFIED="1795283731726" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$rich03.coverage" NAME="rich03 Coverage Results" MODIFIED="1795215335393" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Rich" />
-    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$contaBancaria_Melhorada.coverage" NAME="contaBancaria-Melhorada Coverage Results" MODIFIED="1795361095469" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />
+    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$contaBancaria_Melhorada.coverage" NAME="contaBancaria-Melhorada Coverage Results" MODIFIED="1795369275770" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />
   </component>
 </project>
