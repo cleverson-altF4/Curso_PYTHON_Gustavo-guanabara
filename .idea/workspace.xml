@@ -5,8 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0ccaafef-fe5b-4e39-b925-621617c146fd" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO/desafio-5.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO/desafio-6.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,61 +24,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000248735032269" />
-      <entry key="S2" value="1.1198827076296163" />
-      <entry key="S5" value="1.897073210244945" />
-      <entry key="S10" value="3.6140107019115155" />
-      <entry key="S30" value="7.565025114978352" />
-      <entry key="S60" value="9.46341430689253" />
-      <entry key="M2" value="10.639390437574118" />
-      <entry key="M5" value="11.49226325323311" />
-      <entry key="M10" value="12.80631089017482" />
-      <entry key="M15" value="16.089345354026825" />
-      <entry key="M30" value="37.92865800762204" />
-      <entry key="H1" value="103.0267511783304" />
-      <entry key="H2" value="255.9258591157828" />
-      <entry key="H4" value="589.1732630538847" />
-      <entry key="D1" value="2441.3007771319117" />
-      <entry key="W1" value="3670.167727144346" />
+      <entry key="MS100" value="2.280541942175884E-259" />
+      <entry key="MS500" value="1.9596192700338324E-52" />
+      <entry key="S2" value="2.40092706391475E-13" />
+      <entry key="S5" value="2.2017355519363422E-5" />
+      <entry key="S10" value="0.010869446723667681" />
+      <entry key="S30" value="0.9305833269860505" />
+      <entry key="S60" value="3.4704560772514794" />
+      <entry key="M2" value="8.777609262366811" />
+      <entry key="M5" value="21.170861283149854" />
+      <entry key="M10" value="30.862145557221805" />
+      <entry key="M15" value="35.35485969660916" />
+      <entry key="M30" value="41.79643516607876" />
+      <entry key="H1" value="53.84189679990505" />
+      <entry key="H2" value="94.99171689567677" />
+      <entry key="H4" value="266.4116102484819" />
+      <entry key="D1" value="2121.880291198528" />
+      <entry key="W1" value="3723.301012243729" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.242518735397477E-38" />
-      <entry key="MS500" value="2.631405227970079E-8" />
-      <entry key="S2" value="0.01572686977168461" />
-      <entry key="S5" value="0.2809307888659603" />
-      <entry key="S10" value="0.8231026746771148" />
-      <entry key="S30" value="1.878702628749362" />
-      <entry key="S60" value="2.361071950120431" />
-      <entry key="M2" value="2.6576446780136154" />
-      <entry key="M5" value="2.8791419652952803" />
-      <entry key="M10" value="3.3209285490239298" />
-      <entry key="M15" value="4.489185117385437" />
-      <entry key="M30" value="12.709123350915473" />
-      <entry key="H1" value="39.2796566755523" />
-      <entry key="H2" value="104.01023930416834" />
-      <entry key="H4" value="241.88008801942578" />
-      <entry key="D1" value="889.5245171520546" />
-      <entry key="W1" value="1260.348284587326" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000020863" />
+      <entry key="S5" value="1.000029558281422" />
+      <entry key="S10" value="1.0080505962458015" />
+      <entry key="S30" value="1.4736599098966998" />
+      <entry key="S60" value="2.633336860472756" />
+      <entry key="M2" value="5.17977900245161" />
+      <entry key="M5" value="11.505449809352175" />
+      <entry key="M10" value="16.547740013943645" />
+      <entry key="M15" value="18.891478156901854" />
+      <entry key="M30" value="21.965486224236948" />
+      <entry key="H1" value="25.99221476309599" />
+      <entry key="H2" value="40.483944062043015" />
+      <entry key="H4" value="108.58794534953927" />
+      <entry key="D1" value="776.6025294515994" />
+      <entry key="W1" value="1285.530270174061" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7791645796604998" />
-      <entry key="MS500" value="0.9513301324852109" />
-      <entry key="S2" value="1.086214576491559" />
-      <entry key="S5" value="2.0245858029899546" />
-      <entry key="S10" value="4.250468781183358" />
-      <entry key="S30" value="9.31774677744423" />
-      <entry key="S60" value="11.74760604357006" />
-      <entry key="M2" value="13.254384271197376" />
-      <entry key="M5" value="14.353121451168896" />
-      <entry key="M10" value="16.116818976464835" />
-      <entry key="M15" value="20.568732619994826" />
-      <entry key="M30" value="50.62184776980804" />
-      <entry key="H1" value="142.28147413060975" />
-      <entry key="H2" value="359.90491135772584" />
-      <entry key="H4" value="831.0185845930249" />
-      <entry key="D1" value="3330.8025544411216" />
-      <entry key="W1" value="4930.511222673933" />
+      <entry key="MS100" value="4.683906832642893E-4" />
+      <entry key="MS500" value="0.21583488964360298" />
+      <entry key="S2" value="0.6816013036419876" />
+      <entry key="S5" value="0.8578914469101142" />
+      <entry key="S10" value="0.9434261136372515" />
+      <entry key="S30" value="2.3461786839638883" />
+      <entry key="S60" value="6.035386653733029" />
+      <entry key="M2" value="13.882796204977314" />
+      <entry key="M5" value="32.60853799837655" />
+      <entry key="M10" value="47.361147223676305" />
+      <entry key="M15" value="54.2092633934643" />
+      <entry key="M30" value="63.74038579691132" />
+      <entry key="H1" value="79.82133748005678" />
+      <entry key="H2" value="135.46531087548806" />
+      <entry key="H4" value="374.9848570075831" />
+      <entry key="D1" value="2898.463284441267" />
+      <entry key="W1" value="5008.8264561109945" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -97,79 +96,80 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.Desafio-resolvido_guanabara-1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Desafio-resolvido_guanabara-2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Desafio-resolvido_guanabara-3.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Desafio-resolvido_guanabara-6.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Maior e menor da sequência.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Projeto-listadecompras.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Retangulo.executor&quot;: &quot;Run&quot;,
-    &quot;Python.__str__repr__.executor&quot;: &quot;Run&quot;,
-    &quot;Python.aprendizado-funcoes.executor&quot;: &quot;Run&quot;,
-    &quot;Python.aprendizado.executor&quot;: &quot;Run&quot;,
-    &quot;Python.atributoClasse___atributoInstancia.executor&quot;: &quot;Run&quot;,
-    &quot;Python.aula-1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.aula-2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.aula-3.executor&quot;: &quot;Run&quot;,
-    &quot;Python.aula-5.executor&quot;: &quot;Run&quot;,
-    &quot;Python.aula-6.executor&quot;: &quot;Run&quot;,
-    &quot;Python.camera.executor&quot;: &quot;Run&quot;,
-    &quot;Python.contaBancaria-Melhorada.executor&quot;: &quot;Run&quot;,
-    &quot;Python.contaBancaria.executor&quot;: &quot;Run&quot;,
-    &quot;Python.controle.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio-1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio-2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio-3.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio-4.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio-5.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio-7-superPA.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafo-16.executor&quot;: &quot;Run&quot;,
-    &quot;Python.funcionario.executor&quot;: &quot;Run&quot;,
-    &quot;Python.fundamentos.executor&quot;: &quot;Run&quot;,
-    &quot;Python.inspect.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lista-com-pares-e-impares.executor&quot;: &quot;Run&quot;,
-    &quot;Python.livros.executor&quot;: &quot;Run&quot;,
-    &quot;Python.music.executor&quot;: &quot;Run&quot;,
-    &quot;Python.palpiteMegasena.executor&quot;: &quot;Run&quot;,
-    &quot;Python.palpite_megasena.executor&quot;: &quot;Run&quot;,
-    &quot;Python.pow_log.executor&quot;: &quot;Run&quot;,
-    &quot;Python.primeira-classe.executor&quot;: &quot;Run&quot;,
-    &quot;Python.random.executor&quot;: &quot;Run&quot;,
-    &quot;Python.rich01.executor&quot;: &quot;Run&quot;,
-    &quot;Python.rich02.executor&quot;: &quot;Run&quot;,
-    &quot;Python.rich03.executor&quot;: &quot;Run&quot;,
-    &quot;Python.rich04.executor&quot;: &quot;Run&quot;,
-    &quot;Python.rich05.executor&quot;: &quot;Run&quot;,
-    &quot;Python.rich06.executor&quot;: &quot;Run&quot;,
-    &quot;Python.str__getstate.executor&quot;: &quot;Run&quot;,
-    &quot;Python.teste.executor&quot;: &quot;Run&quot;,
-    &quot;Python.venda.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;ToolWindow.Run.ShowToolbar&quot;: &quot;false&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;deletionFromPopupRequiresConfirmation&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/clevison/Documentos/GitHub/Curso_PYTHON_Gustavo-guanabara&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;run.code.analysis.last.selected.profile&quot;: &quot;aDefault&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.editor&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.Desafio-resolvido_guanabara-1.executor": "Run",
+    "Python.Desafio-resolvido_guanabara-2.executor": "Run",
+    "Python.Desafio-resolvido_guanabara-3.executor": "Run",
+    "Python.Desafio-resolvido_guanabara-6.executor": "Run",
+    "Python.Maior e menor da sequência.executor": "Run",
+    "Python.Projeto-listadecompras.executor": "Run",
+    "Python.Retangulo.executor": "Run",
+    "Python.__str__repr__.executor": "Run",
+    "Python.aprendizado-funcoes.executor": "Run",
+    "Python.aprendizado.executor": "Run",
+    "Python.atributoClasse___atributoInstancia.executor": "Run",
+    "Python.aula-1.executor": "Run",
+    "Python.aula-2.executor": "Run",
+    "Python.aula-3.executor": "Run",
+    "Python.aula-5.executor": "Run",
+    "Python.aula-6.executor": "Run",
+    "Python.camera.executor": "Run",
+    "Python.contaBancaria-Melhorada.executor": "Run",
+    "Python.contaBancaria.executor": "Run",
+    "Python.controle.executor": "Run",
+    "Python.desafio-1.executor": "Run",
+    "Python.desafio-2.executor": "Run",
+    "Python.desafio-3.executor": "Run",
+    "Python.desafio-4.executor": "Run",
+    "Python.desafio-5.executor": "Run",
+    "Python.desafio-6.executor": "Run",
+    "Python.desafio-7-superPA.executor": "Run",
+    "Python.desafio.executor": "Run",
+    "Python.desafo-16.executor": "Run",
+    "Python.funcionario.executor": "Run",
+    "Python.fundamentos.executor": "Run",
+    "Python.inspect.executor": "Run",
+    "Python.lista-com-pares-e-impares.executor": "Run",
+    "Python.livros.executor": "Run",
+    "Python.music.executor": "Run",
+    "Python.palpiteMegasena.executor": "Run",
+    "Python.palpite_megasena.executor": "Run",
+    "Python.pow_log.executor": "Run",
+    "Python.primeira-classe.executor": "Run",
+    "Python.random.executor": "Run",
+    "Python.rich01.executor": "Run",
+    "Python.rich02.executor": "Run",
+    "Python.rich03.executor": "Run",
+    "Python.rich04.executor": "Run",
+    "Python.rich05.executor": "Run",
+    "Python.rich06.executor": "Run",
+    "Python.str__getstate.executor": "Run",
+    "Python.teste.executor": "Run",
+    "Python.venda.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "ToolWindow.Run.ShowToolbar": "false",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "deletionFromPopupRequiresConfirmation": "false",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/home/clevison/Documentos/GitHub/Curso_PYTHON_Gustavo-guanabara",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "run.code.analysis.last.selected.profile": "aDefault",
+    "settings.editor.selected.configurable": "preferences.editor",
+    "to.speed.mode.migration.done": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara" />
@@ -389,7 +389,7 @@
       <workItem from="1795379410132" duration="2043000" />
       <workItem from="1795722194304" duration="471000" />
       <workItem from="1795722682374" duration="5058000" />
-      <workItem from="1795964462639" duration="5001000" />
+      <workItem from="1795964462639" duration="9824000" />
     </task>
     <servers />
   </component>
@@ -409,12 +409,13 @@
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$camera.coverage" NAME="camera Coverage Results" MODIFIED="1787410753483" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Aprendizado_Drones/aprendizado sobre altitudes/camera pelo OpenCV" />
+    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$desafio_6.coverage" NAME="desafio-6 Coverage Results" MODIFIED="1795998103118" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$__str__repr__.coverage" NAME="__str__repr__ Coverage Results" MODIFIED="1795137349248" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/brincandoPOO" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$rich04.coverage" NAME="rich04 Coverage Results" MODIFIED="1795374315823" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/ExerciciosRich" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$controle.coverage" NAME="controle Coverage Results" MODIFIED="1795379605589" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/brincandoPOO" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$Retangulo.coverage" NAME="Retangulo Coverage Results" MODIFIED="1786482404745" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$aula_2.coverage" NAME="aula-2 Coverage Results" MODIFIED="1786228430751" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />
-    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$livros.coverage" NAME="livros Coverage Results" MODIFIED="1786228614187" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />
+    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$livros.coverage" NAME="livros Coverage Results" MODIFIED="1795972539128" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$desafio_3.coverage" NAME="desafio-3 Coverage Results" MODIFIED="1795723427950" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$rich01.coverage" NAME="rich01 Coverage Results" MODIFIED="1795372602719" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/ExerciciosRich" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$rich02.coverage" NAME="rich02 Coverage Results" MODIFIED="1795372809573" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/ExerciciosRich" />
