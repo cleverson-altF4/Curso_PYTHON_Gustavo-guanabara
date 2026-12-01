@@ -5,7 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0ccaafef-fe5b-4e39-b925-621617c146fd" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO/desafio-6.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO/desafio-6.py" beforeDir="false" afterPath="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO/desafio-6.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,61 +25,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.280541942175884E-259" />
-      <entry key="MS500" value="1.9596192700338324E-52" />
-      <entry key="S2" value="2.40092706391475E-13" />
-      <entry key="S5" value="2.2017355519363422E-5" />
-      <entry key="S10" value="0.010869446723667681" />
-      <entry key="S30" value="0.9305833269860505" />
-      <entry key="S60" value="3.4704560772514794" />
-      <entry key="M2" value="8.777609262366811" />
-      <entry key="M5" value="21.170861283149854" />
-      <entry key="M10" value="30.862145557221805" />
-      <entry key="M15" value="35.35485969660916" />
-      <entry key="M30" value="41.79643516607876" />
-      <entry key="H1" value="53.84189679990505" />
-      <entry key="H2" value="94.99171689567677" />
-      <entry key="H4" value="266.4116102484819" />
-      <entry key="D1" value="2121.880291198528" />
-      <entry key="W1" value="3723.301012243729" />
+      <entry key="MS100" value="1.0000059034919493" />
+      <entry key="MS500" value="1.0899957074197835" />
+      <entry key="S2" value="1.5496006602969774" />
+      <entry key="S5" value="1.867307936108626" />
+      <entry key="S10" value="2.174650770738365" />
+      <entry key="S30" value="2.792512124296134" />
+      <entry key="S60" value="3.348583442706506" />
+      <entry key="M2" value="4.032458411610944" />
+      <entry key="M5" value="5.292604459122048" />
+      <entry key="M10" value="7.520571942916933" />
+      <entry key="M15" value="13.330208160900428" />
+      <entry key="M30" value="47.445526317453435" />
+      <entry key="H1" value="116.94885930828148" />
+      <entry key="H2" value="210.65145560874876" />
+      <entry key="H4" value="392.23044615254156" />
+      <entry key="D1" value="2247.479381078501" />
+      <entry key="W1" value="3957.2946223570457" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000000020863" />
-      <entry key="S5" value="1.000029558281422" />
-      <entry key="S10" value="1.0080505962458015" />
-      <entry key="S30" value="1.4736599098966998" />
-      <entry key="S60" value="2.633336860472756" />
-      <entry key="M2" value="5.17977900245161" />
-      <entry key="M5" value="11.505449809352175" />
-      <entry key="M10" value="16.547740013943645" />
-      <entry key="M15" value="18.891478156901854" />
-      <entry key="M30" value="21.965486224236948" />
-      <entry key="H1" value="25.99221476309599" />
-      <entry key="H2" value="40.483944062043015" />
-      <entry key="H4" value="108.58794534953927" />
-      <entry key="D1" value="776.6025294515994" />
-      <entry key="W1" value="1285.530270174061" />
+      <entry key="MS100" value="8.853056850452699E-81" />
+      <entry key="MS500" value="9.759299600806527E-17" />
+      <entry key="S2" value="9.939420027835045E-5" />
+      <entry key="S5" value="0.02535053629231277" />
+      <entry key="S10" value="0.1761257208047164" />
+      <entry key="S30" value="0.9085130589622412" />
+      <entry key="S60" value="1.6873234730718125" />
+      <entry key="M2" value="2.5682354518163173" />
+      <entry key="M5" value="3.8186852576932573" />
+      <entry key="M10" value="5.21627759995912" />
+      <entry key="M15" value="7.908424588726359" />
+      <entry key="M30" value="22.508208903177113" />
+      <entry key="H1" value="51.219789245885224" />
+      <entry key="H2" value="88.37222039067673" />
+      <entry key="H4" value="160.51747729942062" />
+      <entry key="D1" value="832.6437659784135" />
+      <entry key="W1" value="1382.0508614633334" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.683906832642893E-4" />
-      <entry key="MS500" value="0.21583488964360298" />
-      <entry key="S2" value="0.6816013036419876" />
-      <entry key="S5" value="0.8578914469101142" />
-      <entry key="S10" value="0.9434261136372515" />
-      <entry key="S30" value="2.3461786839638883" />
-      <entry key="S60" value="6.035386653733029" />
-      <entry key="M2" value="13.882796204977314" />
-      <entry key="M5" value="32.60853799837655" />
-      <entry key="M10" value="47.361147223676305" />
-      <entry key="M15" value="54.2092633934643" />
-      <entry key="M30" value="63.74038579691132" />
-      <entry key="H1" value="79.82133748005678" />
-      <entry key="H2" value="135.46531087548806" />
-      <entry key="H4" value="374.9848570075831" />
-      <entry key="D1" value="2898.463284441267" />
-      <entry key="W1" value="5008.8264561109945" />
+      <entry key="MS100" value="0.7320467428249768" />
+      <entry key="MS500" value="1.0223356877913554" />
+      <entry key="S2" value="1.5228945541571675" />
+      <entry key="S5" value="1.8753316117307164" />
+      <entry key="S10" value="2.3276260285905734" />
+      <entry key="S30" value="3.669451573955488" />
+      <entry key="S60" value="5.008302910400715" />
+      <entry key="M2" value="6.58039760863684" />
+      <entry key="M5" value="9.098957873058119" />
+      <entry key="M10" value="12.727383661803774" />
+      <entry key="M15" value="21.227143067633435" />
+      <entry key="M30" value="69.93358307474729" />
+      <entry key="H1" value="168.14439342208973" />
+      <entry key="H2" value="299.00219872116486" />
+      <entry key="H4" value="552.7274798080149" />
+      <entry key="D1" value="3080.1027220838987" />
+      <entry key="W1" value="5339.340389217606" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -193,7 +194,7 @@
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="RUN_AS_SCRIPT" value="false" />
       <option name="SCRIPT_NAME" value="" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -219,7 +220,7 @@
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="false" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -389,7 +390,8 @@
       <workItem from="1795379410132" duration="2043000" />
       <workItem from="1795722194304" duration="471000" />
       <workItem from="1795722682374" duration="5058000" />
-      <workItem from="1795964462639" duration="9824000" />
+      <workItem from="1795964462639" duration="9851000" />
+      <workItem from="1796086298645" duration="6341000" />
     </task>
     <servers />
   </component>
@@ -407,20 +409,30 @@
       </map>
     </option>
   </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO/desafio-5.py</url>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$camera.coverage" NAME="camera Coverage Results" MODIFIED="1787410753483" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Aprendizado_Drones/aprendizado sobre altitudes/camera pelo OpenCV" />
-    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$desafio_6.coverage" NAME="desafio-6 Coverage Results" MODIFIED="1795998103118" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO" />
+    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$desafio_6.coverage" NAME="desafio-6 Coverage Results" MODIFIED="1796094635107" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$__str__repr__.coverage" NAME="__str__repr__ Coverage Results" MODIFIED="1795137349248" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/brincandoPOO" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$rich04.coverage" NAME="rich04 Coverage Results" MODIFIED="1795374315823" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/ExerciciosRich" />
-    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$controle.coverage" NAME="controle Coverage Results" MODIFIED="1795379605589" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/brincandoPOO" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$Retangulo.coverage" NAME="Retangulo Coverage Results" MODIFIED="1786482404745" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />
+    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$controle.coverage" NAME="controle Coverage Results" MODIFIED="1795379605589" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/brincandoPOO" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$aula_2.coverage" NAME="aula-2 Coverage Results" MODIFIED="1786228430751" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$livros.coverage" NAME="livros Coverage Results" MODIFIED="1795972539128" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$desafio_3.coverage" NAME="desafio-3 Coverage Results" MODIFIED="1795723427950" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$rich01.coverage" NAME="rich01 Coverage Results" MODIFIED="1795372602719" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/ExerciciosRich" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$rich02.coverage" NAME="rich02 Coverage Results" MODIFIED="1795372809573" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/ExerciciosRich" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$funcionario.coverage" NAME="funcionario Coverage Results" MODIFIED="1786836425976" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />
-    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$desafio_5.coverage" NAME="desafio-5 Coverage Results" MODIFIED="1795971309463" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO" />
+    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$desafio_5.coverage" NAME="desafio-5 Coverage Results" MODIFIED="1796091040751" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$aula_3.coverage" NAME="aula-3 Coverage Results" MODIFIED="1786226412514" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$desafio_2.coverage" NAME="desafio-2 Coverage Results" MODIFIED="1795722535730" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$rich05.coverage" NAME="rich05 Coverage Results" MODIFIED="1795375958225" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/ExerciciosRich" />
@@ -433,6 +445,6 @@
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$str__getstate.coverage" NAME="str__getstate Coverage Results" MODIFIED="1795283731726" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$rich03.coverage" NAME="rich03 Coverage Results" MODIFIED="1795373495824" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/ExerciciosRich" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$inspect.coverage" NAME="inspect Coverage Results" MODIFIED="1795374565280" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/ExerciciosRich" />
-    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$contaBancaria_Melhorada.coverage" NAME="contaBancaria-Melhorada Coverage Results" MODIFIED="1795723073485" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />
+    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$contaBancaria_Melhorada.coverage" NAME="contaBancaria-Melhorada Coverage Results" MODIFIED="1796086434870" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />
   </component>
 </project>

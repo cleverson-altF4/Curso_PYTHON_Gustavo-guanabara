@@ -1,4 +1,5 @@
 from rich import print
+from rich.panel import Panel
 
 class Livro:
     def __init__(self, titulo, paginas):
@@ -6,15 +7,17 @@ class Livro:
         self.totalPaginas = paginas
         self.paginaAtual = 1
 
-        print(f":open_book: Você abriu o livro {self.titulo} que tem {self.totalPaginas} páginas no total. Você agora está na página {self.paginaAtual}")
+        print(f":open_book: Você abriu o livro {self.titulo} que tem {self.totalPaginas} páginas no total. ")
 
-    def avancarPaginas(self, pagina=1):
+
+    def avancarPaginas(self, quantidade=1):
         contador = 0
-        for pg in range(0, pagina, 1):
+        for pg in range(0, quantidade, 1):
             if not self.finalPagina():
                 self.paginaAtual += 1
-                print(f"Página: {self.paginaAtual}", end=' ')
+                print(f"Página: {self.paginaAtual} :arrow_forward:", end=' ')
                 contador += 1
+        print(Panel(f"\n\n[red]Você avançou {contador} páginas e agora está na página: {self.paginaAtual}[/]"))
 
     def finalPagina(self) -> bool:
         if self.paginaAtual == self.totalPaginas:
@@ -22,6 +25,5 @@ class Livro:
         else:
             return False
 
-l1 = Livro("Harry potter", 1)
-l1.avancarPaginas(2)
-print(l1)
+l1 = Livro("Harry potter", 85)
+l1.avancarPaginas(5)
