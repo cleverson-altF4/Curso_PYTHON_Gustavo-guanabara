@@ -5,9 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0ccaafef-fe5b-4e39-b925-621617c146fd" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/POO_SQLITE/abstracao.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/POO_SQLITE/mini-biblioteca.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/POO_SQLITE/mini-biblioteca.py" beforeDir="false" afterPath="$PROJECT_DIR$/POO_SQLITE/mini-biblioteca.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,61 +25,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.189794195194612E-149" />
-      <entry key="S2" value="1.1502428088159684E-37" />
-      <entry key="S5" value="2.563343375801476E-15" />
-      <entry key="S10" value="8.07425647213116E-8" />
-      <entry key="S30" value="0.013342683342377646" />
-      <entry key="S60" value="0.39690112164418684" />
-      <entry key="M2" value="2.7943449898344475" />
-      <entry key="M5" value="11.820567173891794" />
-      <entry key="M10" value="26.195155153163583" />
-      <entry key="M15" value="40.80838167438517" />
-      <entry key="M30" value="85.1034688799513" />
-      <entry key="H1" value="179.09805840510813" />
-      <entry key="H2" value="342.8952785293495" />
-      <entry key="H4" value="592.8351848474655" />
-      <entry key="D1" value="2528.425461610893" />
-      <entry key="W1" value="4515.462544316259" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000000017109" />
+      <entry key="S30" value="1.0003692091631535" />
+      <entry key="S60" value="1.0660232611602984" />
+      <entry key="M2" value="2.1396915965182823" />
+      <entry key="M5" value="9.257360482380566" />
+      <entry key="M10" value="22.89386519386803" />
+      <entry key="M15" value="37.20904040403536" />
+      <entry key="M30" value="81.16431467525747" />
+      <entry key="H1" value="174.82321907575226" />
+      <entry key="H2" value="338.8080234865861" />
+      <entry key="H4" value="589.4210475715599" />
+      <entry key="D1" value="2526.277987321346" />
+      <entry key="W1" value="4515.659114298789" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0000000000033944" />
-      <entry key="MS500" value="1.0050842642739652" />
-      <entry key="S2" value="1.3164390909484034" />
-      <entry key="S5" value="2.0696736807556695" />
-      <entry key="S10" value="2.8838287164366374" />
-      <entry key="S30" value="4.030252204823207" />
-      <entry key="S60" value="4.605933451744337" />
-      <entry key="M2" value="5.740080735350844" />
-      <entry key="M5" value="9.647840849586968" />
-      <entry key="M10" value="17.30214976393848" />
-      <entry key="M15" value="25.966668797505726" />
-      <entry key="M30" value="50.39480521207979" />
-      <entry key="H1" value="91.84563588968417" />
-      <entry key="H2" value="156.28377402450377" />
-      <entry key="H4" value="253.24701441845806" />
-      <entry key="D1" value="963.2427860527893" />
-      <entry key="W1" value="1616.8627502479574" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="3.341642456519831E-94" />
+      <entry key="S2" value="5.621343788600767E-24" />
+      <entry key="S5" value="9.291324489129262E-10" />
+      <entry key="S10" value="6.110226894344234E-5" />
+      <entry key="S30" value="0.11152224823579183" />
+      <entry key="S60" value="0.7661826348883157" />
+      <entry key="M2" value="2.3411288875263105" />
+      <entry key="M5" value="6.739583524184424" />
+      <entry key="M10" value="14.461106730648082" />
+      <entry key="M15" value="23.04007463832502" />
+      <entry key="M30" value="47.47003942598611" />
+      <entry key="H1" value="89.1405760094438" />
+      <entry key="H2" value="153.96512029174258" />
+      <entry key="H4" value="251.36138563843897" />
+      <entry key="D1" value="962.0437070410784" />
+      <entry key="W1" value="1616.5750640906858" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.2126225547842963E-11" />
-      <entry key="MS500" value="0.008804524443459121" />
-      <entry key="S2" value="0.5397175024222346" />
-      <entry key="S5" value="1.5771834987105002" />
-      <entry key="S10" value="2.5698934499038555" />
-      <entry key="S30" value="3.9117797807879184" />
-      <entry key="S60" value="4.928706758676657" />
-      <entry key="M2" value="8.483446481128372" />
-      <entry key="M5" value="21.426251982571326" />
-      <entry key="M10" value="43.45550167880099" />
-      <entry key="M15" value="66.7315108756721" />
-      <entry key="M30" value="135.4534743977519" />
-      <entry key="H1" value="270.90005725165037" />
-      <entry key="H2" value="499.1400394245159" />
-      <entry key="H4" value="846.0496738212822" />
-      <entry key="D1" value="3491.645262416978" />
-      <entry key="W1" value="6132.319476139282" />
+      <entry key="MS100" value="0.0015008546692265741" />
+      <entry key="MS500" value="0.27243802805333206" />
+      <entry key="S2" value="0.7224651989617628" />
+      <entry key="S5" value="0.8780652159424671" />
+      <entry key="S10" value="0.9371057914081478" />
+      <entry key="S30" value="1.086804721539753" />
+      <entry key="S60" value="1.8090972649465213" />
+      <entry key="M2" value="4.454624822079437" />
+      <entry key="M5" value="15.965330642432468" />
+      <entry key="M10" value="37.3189498173398" />
+      <entry key="M15" value="60.20976045861282" />
+      <entry key="M30" value="128.59179330755222" />
+      <entry key="H1" value="263.92126266376107" />
+      <entry key="H2" value="492.73461915708594" />
+      <entry key="H4" value="840.7501047937728" />
+      <entry key="D1" value="3488.2987302034644" />
+      <entry key="W1" value="6132.228359924787" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -403,7 +402,7 @@
       <workItem from="1796086298645" duration="6410000" />
       <workItem from="1796343992612" duration="3339000" />
       <workItem from="1797115763694" duration="5102000" />
-      <workItem from="1797196067273" duration="8641000" />
+      <workItem from="1797196067273" duration="9779000" />
     </task>
     <servers />
   </component>
@@ -444,7 +443,7 @@
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$desafio_3.coverage" NAME="desafio-3 Coverage Results" MODIFIED="1795723427950" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Desafios-POO" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$conta.coverage" NAME="conta Coverage Results" MODIFIED="1797117681330" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/POO_SQLITE" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$rich01.coverage" NAME="rich01 Coverage Results" MODIFIED="1795372602719" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/ExerciciosRich" />
-    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$mini_biblioteca.coverage" NAME="mini-biblioteca Coverage Results" MODIFIED="1797205356034" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/POO_SQLITE" />
+    <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$mini_biblioteca.coverage" NAME="mini-biblioteca Coverage Results" MODIFIED="1797207861389" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/POO_SQLITE" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$polimorfismo.coverage" NAME="polimorfismo Coverage Results" MODIFIED="1797196257467" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/POO_SQLITE" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$rich02.coverage" NAME="rich02 Coverage Results" MODIFIED="1795372809573" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/Exercicios/ExerciciosRich" />
     <SUITE FILE_PATH="coverage/Curso_PYTHON_Gustavo_guanabara$funcionario.coverage" NAME="funcionario Coverage Results" MODIFIED="1786836425976" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Módulo 4 - Gustavo Guanabara/POO " />

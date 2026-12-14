@@ -64,4 +64,4 @@ lista = [
 
 for item in lista:
     item.apresentar()
-    print("Multa para 4 dias de atraso: R$", item.calcular_multa(4))
+    print(f"Multa para dias de atraso: R$", item.calcular_multa(4))
